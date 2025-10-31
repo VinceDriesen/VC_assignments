@@ -1,0 +1,16 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python Debugger: Current File",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "program/main.py",
+            "console": "integratedTerminal",
+            "env": {
+                "QT_QPA_PLATFORM": "xcb",
+                "XDG_SESSION_TYPE": "x11"  // Zorgt ervoor dat XDG-applicaties weten dat ze in een X11-sessie draaien
+            }
+        }
+    ]
+}

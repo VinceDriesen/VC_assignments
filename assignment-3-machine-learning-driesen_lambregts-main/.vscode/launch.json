@@ -1,0 +1,11 @@
+{
+    "configurations": [
+        {
+            "name": "Python Debugger: core.main as module",
+            "type": "debugpy",
+            "request": "launch",
+            "module": "core.main",
+            "console": "integratedTerminal"
+        }
+    ]
+}
